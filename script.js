@@ -60,6 +60,11 @@ function calcular(){
         if(operador === "/"){
           return num1 / (num2 / 100);
         }
+        
+        if(operador === "%"){
+          return num2 * (num1 / 100);
+        }
+        
 
       }
     );
